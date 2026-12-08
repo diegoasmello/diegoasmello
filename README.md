@@ -1,6 +1,6 @@
 ### Hey, I'm Diego Mello! 👋
 
-- 🧑‍💻 Senior Front-End Engineer — JavaScript, TypeScript, React
+- 🧑‍💻 Senior Frontend Engineer — React, Next.js, TypeScript
 - 🎨 Degree in Graphic Design (UI/UX)
 - 🌎 From Brazil
 
